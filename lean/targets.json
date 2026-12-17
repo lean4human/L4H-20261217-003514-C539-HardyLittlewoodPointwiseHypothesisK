@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003514-C539-HardyLittlewoodPointwiseHypothesisK",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "aef2326134c9d3a8d155be9814a749cee3e3221dfdedf74ba0e4847ada2c7379",
+      "source": {
+        "revision": "3bbae0b9fe90f6172ea080f798e5507b2d3fea1b",
+        "path": "README.md",
+        "sha256": "de3a04aae11ad59e88c2321c77c6ed9e2248a3a2d6ebf2d819f2d9d21ae38164",
+        "authors": [
+          "G. H. Hardy",
+          "J. E. Littlewood"
+        ],
+        "locator": "Section 1.4, printed p. 4, PDF p. 5, Hypothesis K and equation (1.41). Section 1.1, printed p. 1, PDF p. 2, fixes the exponent range and the coefficient in (1.11).",
+        "prior_credit": "Mahler’s 1936 cubic lower bound refutes the family asserted here. The bounds for individual exponents remain separate mathematical assertions."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each fixed integer $k\\ge 3$ and every real $\\varepsilon>0$, there is a constant $C>0$ such that $R_k(n)\\le Cn^\\varepsilon$ for every positive integer $n$.",
+          "title": "Hardy–Littlewood Hypothesis K on pointwise representation counts",
+          "value": "The weighted representation count preserves the convention of the original generating series. The quantified statement captures a family of pointwise bounds and is refuted by the cubic case."
+        },
+        "zh": {
+          "statement": "对每个固定整数 $k\\ge 3$ 以及任意实数 $\\varepsilon>0$，存在常数 $C>0$，使每个正整数 $n$ 都满足 $R_k(n)\\le Cn^\\varepsilon$。",
+          "title": "Hardy–Littlewood 假设 K 的表示数逐点上界",
+          "value": "加权表示数保留了原文的生成函数约定。命题逐个指数给出逐点上界，其中的立方情形构成对全称命题的反例。"
+        }
+      }
+    }
+  }
 }
